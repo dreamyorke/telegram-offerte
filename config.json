@@ -1,0 +1,20 @@
+{
+  "channel": "vereoffertetech",
+  "filters": [
+    {
+      "name": "RTX 5070 / 5070 Ti",
+      "pattern": "\\b5070\\b",
+      "max_price": null
+    },
+    {
+      "name": "RX 9070 / 9070 XT",
+      "pattern": "\\b9070\\b",
+      "max_price": null
+    }
+  ],
+  "exclude": [
+    "laptop",
+    "notebook",
+    "portatile"
+  ]
+}
