@@ -176,6 +176,9 @@ def main():
     state = load_json(STATE, {})
     last_id = state.get("last_id")
     posts = fetch_new(cfg["channel"], last_id)
+    if not posts and not fetch_page(cfg["channel"]):
+        sys.exit("Errore: la pagina del canale non contiene post (bloccata o cambiata?).")
+    print(f"Ultimo post visto: {last_id}, post nuovi: {len(posts)}")
     if last_id is None:
         # primo avvio: segna come visti i post attuali senza notificare
         if posts:
